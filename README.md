@@ -38,6 +38,10 @@ Key principles that run through every case study:
 | [03](./case-studies/03-microservices-api-gateway/README.md) | Microservices API Gateway | Cloud / API | Contract drift, cascading failures, auth bypass |
 | [04](./case-studies/04-healthcare-portal/README.md) | Healthcare Patient Portal | Healthcare / HIPAA | PHI exposure, audit trail, availability |
 | [05](./case-studies/05-auth-identity-system/README.md) | Auth & Identity System | Security / IAM | Privilege escalation, token leakage, protocol misimplementation |
+| [06](./case-studies/06-cloud-native-saas/README.md) | Cloud-Native SaaS Application | Cloud / Multi-Tenant | Cross-tenant isolation, DEK management, blue-green deployment |
+| [07](./case-studies/07-hybrid-cloud-strategy/README.md) | Hybrid Cloud Architecture | Cloud / On-Prem | Connectivity failover, data residency, identity federation |
+| [08](./case-studies/08-client-server-architectures/README.md) | Client-Server Architectures | Architecture Patterns | Cache consistency, contract drift, offline sync, SQL injection |
+| [09](./case-studies/09-streaming-architectures/README.md) | Streaming Application Architectures | Event / Real-Time / IoT / Video | Consumer lag, late data, WebSocket auth, ABR adaptation |
 
 ---
 
